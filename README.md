@@ -1,4 +1,7 @@
 # EXP-1
+3	Ammeter (DC)	(0-200)mA	3
+4	Bread Board		1
+5	Regulated Power Supply	(0-30)V	1
 6	Connecting wires		As required
 
 THEORY:
